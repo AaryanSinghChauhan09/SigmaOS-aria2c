@@ -1,6 +1,6 @@
 ---
 name: sigmaos-aria2c-maintenance
-description: Maintain SigmaOS-aria2c (system): SigmaOS integration for aria2c: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-aria2c (system): SigmaOS integration for aria2c: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-aria2c Maintenance & Parity Skill

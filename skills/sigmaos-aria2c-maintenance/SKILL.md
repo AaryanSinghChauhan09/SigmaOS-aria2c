@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-aria2c` code, tests, manifests, or do
 |-------|-------|
 | **Name** | `SigmaOS-aria2c` |
 | **Kebab** | `aria2c` |
-| **Description** | SigmaOS integration for aria2c: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for aria2c: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

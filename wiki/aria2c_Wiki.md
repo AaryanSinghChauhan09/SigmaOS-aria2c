@@ -1,6 +1,6 @@
 # SigmaOS-aria2c Component Wiki
 
-SigmaOS integration for aria2c: package management, config deployment, and CLI helpers.
+Integration for aria2c: package management, config deployment, and CLI helpers.
 
 ## Overview
 

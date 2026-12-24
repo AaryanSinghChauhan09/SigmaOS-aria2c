@@ -1,6 +1,6 @@
 # SigmaOS-aria2c
 
-- **Description:** SigmaOS integration for aria2c: package management, config deployment, and CLI helpers.
+- **Description:** Integration for aria2c: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected

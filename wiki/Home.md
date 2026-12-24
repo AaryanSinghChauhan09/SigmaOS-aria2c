@@ -1,10 +1,10 @@
 # SigmaOS-aria2c
 
-SigmaOS integration for aria2c: package management, config deployment, and CLI helpers.
+Integration for aria2c: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-aria2c` — SigmaOS integration for aria2c: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-aria2c` — Integration for aria2c: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

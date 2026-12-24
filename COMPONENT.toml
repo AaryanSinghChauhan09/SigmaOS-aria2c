@@ -3,7 +3,7 @@ name = "SigmaOS-aria2c"
 tier = 2
 stability = "beta"
 language = "shell"
-description = "SigmaOS integration for aria2c: package management, config deployment, and CLI helpers."
+description = "Integration for aria2c: package management, config deployment, and CLI helpers."
 license = "GPL-3.0-or-later"
 upstream = []
 
